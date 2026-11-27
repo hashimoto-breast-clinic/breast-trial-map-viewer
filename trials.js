@@ -6737,9 +6737,9 @@ window.TRIALS = [
     "experimental": "ギレデストラント30 mg/日の術後内分泌療法、予定5年間（閉経前・周閉経期女性および男性にはLHRHアゴニスト併用）",
     "control": "医師選択の標準術後内分泌療法（タモキシフェンまたはAI）、予定5年間",
     "primaryEndpoint": "iDFS（第二原発非乳癌を除く）",
-    "result": "追跡中央値32.3か月：3年iDFS 92.4%対89.6%、HR 0.70（95% CI 0.57–0.87）、P=0.0014。OSは未成熟・非有意。",
-    "safety": "関節痛48.0%対47.1%、ほてり27.4%対28.8%。AE中止5.3%対8.2%。",
-    "caveat": "SABCS 2025一次発表の学会抄録。原著全文は未確認。進行乳癌やCDK4/6阻害薬併用の有効性へ外挿しない。",
+    "result": "追跡中央値32.3か月：3年iDFS 92.4%対89.6%、HR 0.70（95% CI 0.57–0.87）、P=0.001。OSは第1回中間解析でHR 0.79（95% CI 0.56–1.12）、未成熟・非有意。",
+    "safety": "全グレードAE 94.9%対94.4%。関節痛48.0%対AI 50.1%・タモキシフェン31.0%、徐脈11.3%対3.2%。AE中止5.3%対8.2%。",
+    "caveat": "NEJM原著（2026-11-25オンライン掲載）の抄録で確認。原著全文は未確認。進行乳癌やCDK4/6阻害薬併用の有効性へ外挿しない。",
     "agents": [
       "giredestrant"
     ],
@@ -6753,15 +6753,20 @@ window.TRIALS = [
       "ESR1変異を登録条件としない。"
     ],
     "trial_registration": "NCT04961996",
-    "publicationDate": "2026-02-17",
+    "publicationDate": "2026-11-25",
     "publicationYear": 2026,
     "resultDate": "2025-08-08",
     "resultDateLabel": "iDFS中間解析データカットオフ",
     "sources": [
       {
+        "title": "Geyer et al. N Engl J Med 2026（原著）",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
+        "kind": "原著"
+      },
+      {
         "title": "Bardia et al. SABCS 2025 GS1-10（学会一次抄録）",
         "url": "https://aacrjournals.org/clincancerres/article/32/4_Supplement/GS1-10/772276",
-        "kind": "学会一次抄録"
+        "kind": "学会一次抄録（先行発表）"
       },
       {
         "title": "lidERA ClinicalTrials.gov（現行適格条件；主解析と区別）",
@@ -6770,26 +6775,26 @@ window.TRIALS = [
       }
     ],
     "articleEvidence": {
-      "status": "conference_only",
-      "label": "原著論文未確認（学会発表ベース）",
-      "note": "原著全文は未確認。学会公式一次抄録で確認できた範囲のみを記載。",
-      "sourceUrl": "https://aacrjournals.org/clincancerres/article/32/4_Supplement/GS1-10/772276",
-      "checkedDate": "2026-10-06"
+      "status": "abstract_only",
+      "label": "原著論文未確認（抄録ベース）",
+      "note": "NEJM原著の抄録で確認できた範囲のみを記載。原著全文は未確認。",
+      "sourceUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
+      "checkedDate": "2026-11-27"
     },
     "guidelineReferences": [],
-    "checkedDate": "2026-10-06",
+    "checkedDate": "2026-11-27",
     "checkedTimezone": "UTC",
     "japanApproval": "未評価",
     "outcomeStatus": "positive",
     "firstPresentationDate": "2025-12-10",
     "lineLabel": "術前／術後（対象条件参照）",
-    "publicationDateType": "reported_publication_date",
+    "publicationDateType": "online_first",
     "safetyEvidence": {
-      "status": "conference_only",
-      "label": "原著論文未確認（学会発表ベース）",
-      "note": "原著全文は未確認。学会公式一次抄録で確認できた範囲のみを記載。",
-      "sourceUrl": "https://aacrjournals.org/clincancerres/article/32/4_Supplement/GS1-10/772276",
-      "checkedDate": "2026-10-06"
+      "status": "abstract_only",
+      "label": "原著論文未確認（抄録ベース）",
+      "note": "NEJM原著の抄録で確認できた範囲のみを記載。原著全文は未確認。",
+      "sourceUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
+      "checkedDate": "2026-11-27"
     },
     "regimenAgents": [
       "giredestrant",
@@ -6797,11 +6802,12 @@ window.TRIALS = [
       "tamoxifen"
     ],
     "primaryPublication": {
-      "date": "2026-02-17",
+      "date": "2026-11-25",
       "precision": "day",
-      "sourceUrl": "https://aacrjournals.org/clincancerres/article/32/4_Supplement/GS1-10/772276",
-      "sourceType": "conference_abstract",
-      "note": "主要結果の正式学会抄録／発表資料の公表日。企業の先行トップライン発表日と区別。"
+      "sourceUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
+      "sourceTitle": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
+      "sourceType": "original_paper",
+      "note": "NEJM初回主要結果原著のオンライン掲載日（2026-11-25）を確認。先行するSABCS 2025学会発表・抄録の公表日は採用しない。"
     },
     "reports": []
   },
