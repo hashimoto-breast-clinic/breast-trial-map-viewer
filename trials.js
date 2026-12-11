@@ -6759,7 +6759,7 @@ window.TRIALS = [
     "resultDateLabel": "iDFS中間解析データカットオフ",
     "sources": [
       {
-        "title": "Geyer et al. N Engl J Med 2026（原著）",
+        "title": "Geyer et al. N Engl J Med 2026（原著、PMID 43111415）",
         "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
         "kind": "原著"
       },
@@ -6782,7 +6782,7 @@ window.TRIALS = [
       "checkedDate": "2026-11-27"
     },
     "guidelineReferences": [],
-    "checkedDate": "2026-11-27",
+    "checkedDate": "2026-12-12",
     "checkedTimezone": "UTC",
     "japanApproval": "未評価",
     "outcomeStatus": "positive",
@@ -6804,10 +6804,10 @@ window.TRIALS = [
     "primaryPublication": {
       "date": "2026-11-25",
       "precision": "day",
-      "sourceUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2608669",
+      "sourceUrl": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
       "sourceTitle": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
       "sourceType": "original_paper",
-      "note": "NEJM初回主要結果原著のオンライン掲載日（2026-11-25）を確認。先行するSABCS 2025学会発表・抄録の公表日は採用しない。"
+      "note": "NEJM初回主要結果原著のオンライン掲載日（2026-11-25）を確認。先行するSABCS 2025学会発表・抄録の公表日は採用しない。PMID 43111415（PubMedで2026-12-12に確認）。"
     },
     "reports": []
   },
